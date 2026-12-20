@@ -55,7 +55,6 @@ ol {
 
 /* Typography
 =================================== */
-
 /* Regular
 -------------------- */
 
@@ -282,8 +281,7 @@ ol {
 }
 
 .course__list {
-  display: flex;
-  flex-direction: column;
+  display: grid;
   gap: 40px;
   padding-inline: 20px;
   margin-inline: auto;
@@ -521,7 +519,7 @@ ol {
 
 .result__voice-item {
   text-align: center;
-  background-image: url("../img/feature/result/bg-line.png");
+  background-image: url("../img/bg-line.png");
   background-repeat: repeat;
   max-width: 400px;
   padding: 20px;
@@ -609,6 +607,9 @@ ol {
 }
 
 .footer {
+}
+
+.footer__content {
   display: flex;
   gap: 1px;
   justify-content: center;
@@ -676,7 +677,8 @@ ol {
   --------------------------------*/
 
   .course__list {
-    flex-direction: row;
+    gap: 80px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .course__text {
