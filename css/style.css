@@ -97,12 +97,6 @@ ol {
   line-height: normal;
 }
 
-.t-30-medium {
-  font-size: 30px;
-  font-weight: 500;
-  line-height: normal;
-}
-
 /* Bold
 -------------------- */
 
@@ -155,22 +149,17 @@ ol {
   line-height: 20px;
 }
 
-.t-24-bold-ls8 {
-  font-size: 24px;
-  font-weight: 700;
-  line-height: normal;
-  letter-spacing: 0.08em;
-}
-
 /* Layout / 共通の幅・余白
 =================================== */
 
 .l-page {
+  width: 100%;
   max-width: 1400px;
   margin-inline: auto;
 }
 
 .l-inner {
+  width: 100%;
   max-width: 880px;
   padding-inline: 20px;
   margin-inline: auto;
@@ -294,6 +283,7 @@ ol {
 
 .course__image {
   margin-inline: auto;
+  width: 100%;
   max-width: 280px;
   border-radius: 50%;
   margin-bottom: 18px;
@@ -378,11 +368,6 @@ ol {
 
 /* introduction
 -------------------------------- */
-
-.introduction__link-text {
-  margin-inline: auto;
-}
-
 .introduction {
   padding: 40px 0;
   background: var(--color-light-blue);
@@ -604,9 +589,6 @@ ol {
 
 .message__emphasis {
   background-color: var(--color-yellow);
-}
-
-.footer {
 }
 
 .footer__content {
