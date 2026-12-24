@@ -37,9 +37,6 @@ HTML・CSSを中心に学習を続けてきました。
 また、AIを活用した継続的な学習・知識管理の
 仕組みの構築にも取り組んでいます。
 
-- [学習Wikiサイト](https://sw428.github.io/Wiki-Site/)
-- [学習Wikiリポジトリ](https://wiki-site-ej8.pages.dev/)
-
 ## 今後の目標
 
 Webコーダーとして実務経験を積みながら、
