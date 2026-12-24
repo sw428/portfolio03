@@ -38,7 +38,7 @@ HTML・CSSを中心に学習を続けてきました。
 仕組みの構築にも取り組んでいます。
 
 - [学習Wikiサイト](https://sw428.github.io/Wiki-Site/)
-- [学習Wikiリポジトリ](https://github.com/sw428/wiki)
+- [学習Wikiリポジトリ](https://wiki-site-ej8.pages.dev/)
 
 ## 今後の目標
 
